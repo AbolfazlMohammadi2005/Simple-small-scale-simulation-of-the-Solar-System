@@ -13,5 +13,9 @@ This project is a simple Python simulation of the Solar System demonstrating the
 - `matplotlib`
 
 Install the required packages using:
-```bash
-pip install numpy matplotlib
+
+`pip install numpy matplotlib`
+
+## LICENSE
+This project is licensed under the MIT License.
+
